@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Repos\\SmartVendingAssignment\\TelemetryApi\\TelemetryApi.csproj": {}
+    "C:\\dev\\SMV\\TelemetryApi\\TelemetryApi.csproj": {}
   },
   "projects": {
-    "C:\\Repos\\SmartVendingAssignment\\TelemetryApi\\TelemetryApi.csproj": {
+    "C:\\dev\\SMV\\TelemetryApi\\TelemetryApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Repos\\SmartVendingAssignment\\TelemetryApi\\TelemetryApi.csproj",
+        "projectUniqueName": "C:\\dev\\SMV\\TelemetryApi\\TelemetryApi.csproj",
         "projectName": "TelemetryApi",
-        "projectPath": "C:\\Repos\\SmartVendingAssignment\\TelemetryApi\\TelemetryApi.csproj",
-        "packagesPath": "C:\\Users\\HlaKyawHtun\\.nuget\\packages\\",
-        "outputPath": "C:\\Repos\\SmartVendingAssignment\\TelemetryApi\\obj\\",
+        "projectPath": "C:\\dev\\SMV\\TelemetryApi\\TelemetryApi.csproj",
+        "packagesPath": "C:\\Users\\kchand\\.nuget\\packages\\",
+        "outputPath": "C:\\dev\\SMV\\TelemetryApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\HlaKyawHtun\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\kchand\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -22,7 +22,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -48,7 +47,17 @@
           "dependencies": {
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
-              "version": "[8.0.7, )"
+              "version": "[8.0.5, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.*, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.*, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
@@ -74,7 +83,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.205/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

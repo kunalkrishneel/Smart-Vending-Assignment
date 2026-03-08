@@ -1,4 +1,4 @@
-@TelemetryApi_HostAddress = http://localhost:5271
+@TelemetryApi_HostAddress = http://localhost:5070
 
 GET {{TelemetryApi_HostAddress}}/weatherforecast/
 Accept: application/json
